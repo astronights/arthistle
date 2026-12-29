@@ -33,5 +33,11 @@
     "nyc": "^18.0.0",
     "rimraf": "^6.0.1",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "nyc": {
+      "glob": "^15.0.19",
+      "minimatch": "^11.0.30"
+    }
   }
 }
