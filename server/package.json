@@ -37,7 +37,8 @@
   "overrides": {
     "nyc": {
       "glob": "^15.0.19",
-      "minimatch": "^11.0.30"
+      "minimatch": "^11.0.30",
+      "js-yaml": "^3.15.3"
     }
   }
 }
